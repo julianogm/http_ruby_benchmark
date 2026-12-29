@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T18:36:55+00:00",
-  "date": "2026-12-15",
+  "timestamp": "2026-12-29T06:08:32+00:00",
+  "date": "2026-12-29",
   "scenarios": {
     "light": {
       "name": "Light (1 KB)",
@@ -9,39 +9,39 @@
       "gems": [
         {
           "name": "Net::HTTP",
-          "memory_kb": 1142,
-          "allocations": 613,
-          "time_seconds": 0.0549
+          "memory_kb": 1143,
+          "allocations": 623,
+          "time_seconds": 0.0697
         },
         {
           "name": "Faraday",
           "memory_kb": 1099,
-          "allocations": 626,
-          "time_seconds": 0.0614
+          "allocations": 630,
+          "time_seconds": 0.0726
         },
         {
           "name": "HTTParty",
-          "memory_kb": 1052,
-          "allocations": 579,
-          "time_seconds": 0.0547
+          "memory_kb": 991,
+          "allocations": 578,
+          "time_seconds": 0.0718
         },
         {
           "name": "Typhoeus",
           "memory_kb": 82,
           "allocations": 552,
-          "time_seconds": 0.0524
+          "time_seconds": 0.0705
         },
         {
           "name": "httpx",
-          "memory_kb": 1002,
-          "allocations": 946,
-          "time_seconds": 0.0551
+          "memory_kb": 982,
+          "allocations": 947,
+          "time_seconds": 0.0783
         },
         {
           "name": "http.rb",
           "memory_kb": 1159,
-          "allocations": 1529,
-          "time_seconds": 0.0799
+          "allocations": 1526,
+          "time_seconds": 0.1035
         }
       ]
     },
@@ -52,39 +52,39 @@
       "gems": [
         {
           "name": "Net::HTTP",
-          "memory_kb": 1358,
-          "allocations": 626,
-          "time_seconds": 0.0432
+          "memory_kb": 1392,
+          "allocations": 629,
+          "time_seconds": 0.065
         },
         {
           "name": "Faraday",
-          "memory_kb": 1321,
-          "allocations": 634,
-          "time_seconds": 0.0432
+          "memory_kb": 1322,
+          "allocations": 637,
+          "time_seconds": 0.0668
         },
         {
           "name": "HTTParty",
           "memory_kb": 1315,
           "allocations": 584,
-          "time_seconds": 0.0435
+          "time_seconds": 0.0633
         },
         {
           "name": "Typhoeus",
           "memory_kb": 214,
           "allocations": 571,
-          "time_seconds": 0.0425
+          "time_seconds": 0.0741
         },
         {
           "name": "httpx",
           "memory_kb": 420,
-          "allocations": 1054,
-          "time_seconds": 0.0462
+          "allocations": 1052,
+          "time_seconds": 0.068
         },
         {
           "name": "http.rb",
-          "memory_kb": 1054,
-          "allocations": 2016,
-          "time_seconds": 0.0565
+          "memory_kb": 1190,
+          "allocations": 2014,
+          "time_seconds": 0.0967
         }
       ]
     },
@@ -95,39 +95,39 @@
       "gems": [
         {
           "name": "Net::HTTP",
-          "memory_kb": 4383,
-          "allocations": 689,
-          "time_seconds": 0.066
+          "memory_kb": 4402,
+          "allocations": 686,
+          "time_seconds": 0.0449
         },
         {
           "name": "Faraday",
-          "memory_kb": 4184,
-          "allocations": 702,
-          "time_seconds": 0.0714
+          "memory_kb": 4181,
+          "allocations": 690,
+          "time_seconds": 0.045
         },
         {
           "name": "HTTParty",
-          "memory_kb": 4171,
-          "allocations": 644,
-          "time_seconds": 0.0727
+          "memory_kb": 4180,
+          "allocations": 645,
+          "time_seconds": 0.0448
         },
         {
           "name": "Typhoeus",
           "memory_kb": 1489,
-          "allocations": 750,
-          "time_seconds": 0.0711
+          "allocations": 751,
+          "time_seconds": 0.0447
         },
         {
           "name": "httpx",
-          "memory_kb": 2208,
-          "allocations": 1723,
-          "time_seconds": 0.0753
+          "memory_kb": 2206,
+          "allocations": 1724,
+          "time_seconds": 0.0492
         },
         {
           "name": "http.rb",
-          "memory_kb": 1346,
-          "allocations": 4449,
-          "time_seconds": 0.1069
+          "memory_kb": 1350,
+          "allocations": 4451,
+          "time_seconds": 0.0619
         }
       ]
     }
