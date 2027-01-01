@@ -66,39 +66,39 @@ When analyzing the results:
 
 <!-- benchmark-results -->
 
-### HTTP RubyGems Benchmark - 2026-12-29
+### HTTP RubyGems Benchmark - 2027-01-01
 #### Consolidated Results (Light + Normal + Heavy)
 
 **Light (1 KB)** (1 KB, 50 requests)
 
 | Gem | Memory (KB) | Allocations | Time (s) |
 |-----|-----------|------------|----------|
-| Net::HTTP | 1143 | 623 | 0.0697 |
-| Faraday | 1099 | 630 | 0.0726 |
-| HTTParty | 991 | 578 | 0.0718 |
-| Typhoeus | 82 | 552 | 0.0705 |
-| httpx | 982 | 947 | 0.0783 |
-| http.rb | 1159 | 1526 | 0.1035 |
+| Net::HTTP | 1143 | 622 | 0.0442 |
+| Faraday | 1099 | 630 | 0.0441 |
+| HTTParty | 950 | 579 | 0.0443 |
+| Typhoeus | 82 | 552 | 0.0442 |
+| httpx | 695 | 951 | 0.0473 |
+| http.rb | 1159 | 1530 | 0.0553 |
 
 **Normal (100 KB)** (100 KB, 30 requests)
 
 | Gem | Memory (KB) | Allocations | Time (s) |
 |-----|-----------|------------|----------|
-| Net::HTTP | 1392 | 629 | 0.065 |
-| Faraday | 1322 | 637 | 0.0668 |
-| HTTParty | 1315 | 584 | 0.0633 |
-| Typhoeus | 214 | 571 | 0.0741 |
-| httpx | 420 | 1052 | 0.068 |
-| http.rb | 1190 | 2014 | 0.0967 |
+| Net::HTTP | 1358 | 629 | 0.0768 |
+| Faraday | 1253 | 637 | 0.0771 |
+| HTTParty | 1315 | 584 | 0.0808 |
+| Typhoeus | 214 | 571 | 0.0755 |
+| httpx | 420 | 1056 | 0.0847 |
+| http.rb | 1190 | 2012 | 0.1038 |
 
 **Heavy (1 MB)** (1024 KB, 10 requests)
 
 | Gem | Memory (KB) | Allocations | Time (s) |
 |-----|-----------|------------|----------|
-| Net::HTTP | 4402 | 686 | 0.0449 |
-| Faraday | 4181 | 690 | 0.045 |
-| HTTParty | 4180 | 645 | 0.0448 |
-| Typhoeus | 1489 | 751 | 0.0447 |
-| httpx | 2206 | 1724 | 0.0492 |
-| http.rb | 1350 | 4451 | 0.0619 |
+| Net::HTTP | 4394 | 676 | 0.0465 |
+| Faraday | 4196 | 699 | 0.0462 |
+| HTTParty | 4180 | 645 | 0.0456 |
+| Typhoeus | 1489 | 754 | 0.0453 |
+| httpx | 2206 | 1723 | 0.0511 |
+| http.rb | 1347 | 4453 | 0.065 |
 
